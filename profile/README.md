@@ -1,34 +1,40 @@
-# 🏢 Windoors Automatic SRL
+# Windoors Automatic SRL
 
-**Windoors Automatic** is a Romanian company specializing in the **distribution, installation, and maintenance of automatic doors and entrance systems**.  
-We work with a wide range of automation solutions for commercial, industrial, and residential environments.
+**Windoors Automatic** is a Romanian company focused on the **distribution, installation, and maintenance of automatic doors and entrance systems**.
 
----
+Alongside the operational side of the business, we build and maintain a set of **private internal software projects** used for sales, service, operations, infrastructure, and systems integration.
 
-## 💻 Internal Software Development
+## What Lives Here
 
-Although Windoors Automatic is not an IT company, we develop and maintain **custom internal software tools** to improve daily workflows and integrate with our existing systems.  
-This GitHub organization serves as the central hub for those private, company-specific projects.
+This GitHub organization is the home for the internal tooling around the Windoors workflow stack:
 
----
+- CRM and operational software
+- backend APIs and business logic
+- frontend applications for internal users
+- deployment and server infrastructure
+- small utility services for telephony and monitoring
 
-## 📂 Contents
+## Current Repositories
 
-| Project | Description | Status |
-|----------|--------------|--------|
-| [`windoorscrm`](https://github.com/windoors-automatic-srl/windoorscrm) | Internal CRM-style tool built around the **WinMentor** ERP database. Handles document generation, service contracts, product tracking, and maintenance records. | 🟢 Active |
-| [`windoors-portal`](https://github.com/windoors-automatic-srl/windoors-portal) | Future **Next.js**-based client portal for service and maintenance management. Clients will be able to view registered products, monitor service history, and request new interventions. | ⚙️ In development |
-| [`winmentor-classic-rest-adapter`](https://github.com/windoors-automatic-srl/winmentor-classic-rest-adapter) | Future **REST API bridge for WinMentor Classic** using the DocImpServer COM interface. Enables real-time integration with modern web apps. | ⚙️ In development |
+| Repository | Description | Status |
+|------------|-------------|--------|
+| [`api`](https://github.com/windoors-automatic/api) | Django backend for the Windoors platform. Powers the REST API, admin, authentication flows, and the main business domains for service, sales, and management. | Active |
+| [`windoorscrm-frontend`](https://github.com/windoors-automatic-srl/windoorscrm-frontend) | Next.js frontend for the internal CRM stack. Covers CRM overview, sales documents, management views, statistics, service products, revisions, interventions, and planning flows. | Active |
+| [`infra`](https://github.com/windoors-automatic/infra) | Infrastructure and deployment repository for the Docker-based web platform behind `*.windoors.ro`, including reverse proxy, platform services, and deployment stacks. | Active |
+| [`pbx-monitor`](https://github.com/windoors-automatic/pbx-monitor) | Lightweight monitoring service for the phone system. Listens to Asterisk AMI events and sends alerts when monitored PBX endpoints or contacts go offline. | Active |
+| [`windoors-portal`](https://github.com/windoors-automatic-srl/windoors-portal) | Client-facing portal planned for service and maintenance workflows, including product visibility, intervention history, and support requests. | Planned |
+| [`winmentor-classic-rest-adapter`](https://github.com/windoors-automatic-srl/winmentor-classic-rest-adapter) | Integration layer planned for exposing WinMentor Classic functionality through a modern REST API bridge. | Planned |
 
-> All repositories are **private** unless stated otherwise and tailored to internal company operations.
+> Most repositories are private and are built specifically for internal company operations.
 
----
+## Notes
 
-## 👨‍💻 Development
+- The older all-in-one `windoorscrm` setup has since been split into more focused repositories.
+- The organization currently includes both production systems and supporting internal tooling.
+- Planned projects stay listed here to reflect the intended direction of the platform.
 
-This organization is maintained by **Vlad Păun**, developer of the internal digital tools used by Windoors Automatic.  
-Documentation and structure are kept organized for easy continuation by future maintainers.
+## Maintained By
 
----
+Internal development and maintenance are led by **Vlad Păun**, with the goal of keeping the tooling practical, maintainable, and easy to continue over time.
 
-© 2025 Windoors Automatic SRL
+© 2026 Windoors Automatic SRL
